@@ -4,7 +4,7 @@ img {
 
 body {
   text-align: center;
-  font-family: 'Arial';
-  background: azure;
-  color: purple;
+  font-family: 'Arial', sans-serif;
+  background: powderblue;
+  color: #B30000;
 }
