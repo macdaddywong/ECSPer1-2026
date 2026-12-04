@@ -3,8 +3,21 @@ img {
 }
 
 body {
+  margin: 0;
   text-align: center;
   font-family: 'Arial', sans-serif;
   background: powderblue;
   color: #B30000;
+}
+
+.banner {
+  background: #59335f;
+  color: white;
+  font-family: Georgia, serif;
+  padding: 36px 20px;
+}
+
+.banner h1 {
+  font-size: 2.75rem;
+  margin: 0;
 }
